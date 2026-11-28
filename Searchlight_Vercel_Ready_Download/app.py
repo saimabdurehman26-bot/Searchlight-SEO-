@@ -15,6 +15,9 @@ class LocalHandler(APIHandler):
         files = {
             "/": (ROOT / "index.html", "text/html; charset=utf-8"),
             "/index.html": (ROOT / "index.html", "text/html; charset=utf-8"),
+            "/robots.txt": (ROOT / "robots.txt", "text/plain; charset=utf-8"),
+            "/sitemap.xml": (ROOT / "sitemap.xml", "application/xml; charset=utf-8"),
+            "/static/og-image.png": (STATIC / "og-image.png", "image/png"),
             "/static/style.css": (STATIC / "style.css", "text/css; charset=utf-8"),
             "/static/app.js": (STATIC / "app.js", "text/javascript; charset=utf-8"),
         }
